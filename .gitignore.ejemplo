@@ -1,0 +1,5 @@
+# Verifica que tu .gitignore de Laravel incluya:
+.env
+.env.backup
+/vendor
+/node_modules

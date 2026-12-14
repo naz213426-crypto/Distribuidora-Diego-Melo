@@ -1,0 +1,7 @@
+// Agrega estas dos entradas dentro del arreglo de config/services.php
+    'colombia' => [
+        'url' => env('API_COLOMBIA_URL'),
+    ],
+    'trm' => [
+        'url' => env('API_TRM_URL'),
+    ],
